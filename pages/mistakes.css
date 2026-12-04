@@ -1,0 +1,466 @@
+.mistakes-page {
+    overflow-x: hidden;
+}
+
+.mistakes-hero {
+    min-height: 430px;
+    padding: 65px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: var(--pale-blue);
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-hero-text {
+    max-width: 600px;
+}
+
+.mistakes-label {
+    color: var(--light-blue);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.mistakes-hero h1 {
+    color: var(--text-main);
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.mistakes-hero h1 span {
+    color: var(--light-blue);
+}
+
+.mistakes-hero p {
+    color: var(--text-main);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.mistakes-hero-image img {
+    width: 310px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.mistakes-intro {
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.mistakes-intro h2,
+.mistakes-section-heading h2 {
+    color: var(--text-main);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.mistakes-intro p,
+.mistakes-section-heading p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.mistakes-list {
+    padding-left: 22px;
+    color: var(--text-muted);
+    line-height: 2;
+}
+
+.mistakes-intro-note {
+    background: var(--gray);
+    border-radius: 25px;
+    padding: 30px;
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-intro-note span {
+    font-size: 35px;
+}
+
+.mistakes-intro-note h3 {
+    color: var(--text-main);
+    margin: 15px 0 10px;
+}
+
+.mistakes-section-heading {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.mistakes-impulse {
+    padding: 75px 10%;
+    background: var(--bg-alt);
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-example {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: var(--pink);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 30px;
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-example > span {
+    font-size: 32px;
+}
+
+.mistakes-example h3 {
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.mistakes-example p {
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.mistakes-rules {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.mistakes-rule {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 20px;
+    border-bottom: 1px solid var(--rule-border);
+}
+
+.mistakes-rule span {
+    color: var(--light-blue);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.mistakes-rule p {
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+.mistakes-tip {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 850px;
+    margin: 35px auto 0;
+    padding: 25px;
+    background: var(--pale-blue);
+    border-radius: 20px;
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-tip span {
+    font-size: 30px;
+}
+
+.mistakes-tip h3 {
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.mistakes-tip p {
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.mistakes-scam {
+    padding: 75px 10%;
+}
+
+.mistakes-scam-intro {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 850px;
+    margin: 0 auto 35px;
+}
+
+.mistakes-scam-intro span {
+    font-size: 35px;
+}
+
+.mistakes-scam-intro p {
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+.mistakes-subtitle {
+    color: var(--text-main);
+    font-size: 21px;
+    margin: 30px 0 20px;
+}
+
+.mistakes-scam-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.mistakes-scam-card {
+    padding: 25px;
+    background: var(--bg-alt);
+    border-radius: 20px;
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-scam-card span {
+    font-size: 30px;
+}
+
+.mistakes-scam-card p {
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-top: 12px;
+}
+
+.mistakes-scam-example {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 35px;
+    padding: 25px;
+    background: var(--pink);
+    border-radius: 20px;
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-scam-example > span {
+    font-size: 32px;
+}
+
+.mistakes-scam-example h3 {
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.mistakes-scam-example p {
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.mistakes-protection {
+    margin-top: 45px;
+}
+
+.mistakes-protection h3 {
+    color: var(--text-main);
+    font-size: 23px;
+    margin-bottom: 25px;
+}
+
+.mistakes-protection-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.mistakes-protection-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 20px;
+    background: var(--bg-alt);
+    border-radius: 15px;
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-protection-item span {
+    color: var(--light-blue);
+    font-weight: bold;
+    font-size: 19px;
+}
+
+.mistakes-protection-item p {
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.mistakes-warning {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    margin-top: 35px;
+    padding: 25px;
+    background: var(--pale-blue);
+    border-radius: 20px;
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-warning span {
+    font-size: 30px;
+}
+
+.mistakes-warning p {
+    color: var(--text-main);
+    line-height: 1.8;
+}
+
+.mistakes-facts {
+    padding: 75px 10%;
+    background: var(--bg-alt);
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-facts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.mistakes-fact-card {
+    background: var(--input-bg);
+    border-radius: 20px;
+    padding: 28px;
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-fact-card span {
+    font-size: 32px;
+}
+
+.mistakes-fact-card p {
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.mistakes-conclusion {
+    margin: 75px 10%;
+    padding: 55px 30px;
+    text-align: center;
+    background: var(--pale-blue);
+    border-radius: 25px;
+    transition: background-color 0.25s ease;
+}
+
+.mistakes-conclusion h2 {
+    color: var(--text-main);
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.mistakes-conclusion p {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+.mistakes-button {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.mistakes-button:hover {
+    background: var(--light-blue);
+}
+
+.mistakes-questions {
+    padding: 75px 10%;
+}
+
+.mistakes-question-list {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.mistakes-question {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 22px;
+    border-bottom: 1px solid var(--rule-border);
+}
+
+.mistakes-question span {
+    color: var(--light-blue);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.mistakes-question p {
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+    .mistakes-scam-grid,
+    .mistakes-facts-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mistakes-hero h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 650px) {
+    .mistakes-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 7%;
+    }
+
+    .mistakes-hero-image img {
+        width: 220px;
+    }
+
+    .mistakes-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .mistakes-scam-grid,
+    .mistakes-facts-grid,
+    .mistakes-protection-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mistakes-intro,
+    .mistakes-impulse,
+    .mistakes-scam,
+    .mistakes-facts,
+    .mistakes-questions {
+        padding: 55px 7%;
+    }
+
+    .mistakes-hero h1 {
+        font-size: 35px;
+    }
+
+    .mistakes-intro h2,
+    .mistakes-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .mistakes-conclusion {
+        margin: 50px 7%;
+        padding: 40px 20px;
+    }
+
+    .mistakes-rule,
+    .mistakes-question {
+        gap: 15px;
+    }
+}

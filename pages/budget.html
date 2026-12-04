@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мій бюджет — FinSmart</title>
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="budget.css">
+</head>
+
+<body class="budget-page">
+
+    <header class="header">
+        <a href="../index.html" class="logo">Fin<span>Smart.</span></a>
+
+        <nav class="navigation">
+            <a href="../index.html#about">Про проєкт</a>
+            <a href="../index.html#sections">Навчання</a>
+            <a href="../index.html#team">Наша команда</a>
+        </nav>
+
+        <div class="header-actions">
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Перемкнути тему" title="Змінити тему">
+                🌙
+            </button>
+            <a href="../index.html#sections" class="header-button">
+                Усі розділи →
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="budget-hero">
+            <div class="budget-hero-content">
+                <span class="budget-label">РОЗДІЛ 01 · ФІНАНСИ</span>
+
+                <h1>Особистий <span>бюджет.</span></h1>
+
+                <p>
+                    Навчаємося розуміти свої доходи, контролювати витрати
+                    та правильно розпоряджатися грошима.
+                </p>
+
+                <a href="#income-expenses" class="budget-button">
+                    Почати навчання →
+                </a>
+            </div>
+
+            <div class="budget-hero-image">
+                <img src="../image/cathuggingmoney-removebg-preview.png"
+                     alt="Фінтик із грошима">
+            </div>
+        </section>
+
+
+        <section class="budget-intro">
+
+            <div class="budget-intro-image">
+                <img src="../image/kotik_golova-removebg-preview.png" alt="Ілюстрація особистого бюджету">
+            </div>
+
+            <div class="budget-intro-content">
+                <span class="budget-label">01 / ОСНОВИ</span>
+
+                <h2>Що таке особистий бюджет?</h2>
+
+                <p>
+                    Особистий бюджет — це план, який допомагає людині
+                    розуміти, скільки грошей вона отримує, скільки витрачає
+                    та скільки може відкласти.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="income-expenses" id="income-expenses">
+
+            <div class="budget-heading">
+                <span class="budget-label">02 · ОСНОВНІ ПОНЯТТЯ</span>
+                <h2>Доходи та <span>витрати.</span></h2>
+                <p>
+                    Щоб правильно керувати грошима,
+                    потрібно розуміти дві основні складові бюджету.
+                </p>
+            </div>
+
+            <div class="finance-cards">
+
+                <article class="finance-card income-card">
+                    <div class="finance-card-top">
+                        <span class="finance-number">01</span>
+                        <span class="finance-symbol">+</span>
+                    </div>
+
+                    <h3>Доходи</h3>
+
+                    <p class="finance-description">
+                        Доходи — це гроші, які людина отримує.
+                        Вони бувають різними:
+                    </p>
+
+                    <ul>
+                        <li>Кишенькові гроші від батьків.</li>
+                        <li>Заробітна плата за роботу.</li>
+                        <li>Подаровані гроші на свята.</li>
+                        <li>Гроші від продажу непотрібних речей.</li>
+                        <li>Додатковий заробіток, наприклад допомога
+                            сусідам або виконання невеликих доручень.</li>
+                    </ul>
+                </article>
+
+
+                <article class="finance-card expense-card">
+                    <div class="finance-card-top">
+                        <span class="finance-number">02</span>
+                        <span class="finance-symbol">−</span>
+                    </div>
+
+                    <h3>Витрати</h3>
+
+                    <p class="finance-description">
+                        Витрати — це гроші, які людина витрачає.
+                        Наприклад:
+                    </p>
+
+                    <ul>
+                        <li>Купівля їжі та напоїв.</li>
+                        <li>Оплата проїзду.</li>
+                        <li>Купівля одягу та взуття.</li>
+                        <li>Розваги та походи в кіно.</li>
+                        <li>Купівля ігор, книг і шкільного приладдя.</li>
+                    </ul>
+                </article>
+
+            </div>
+        </section>
+
+
+        <section class="expense-types">
+
+            <div class="budget-heading">
+                <span class="budget-label">03 · НАВЧАЄМОСЯ РОЗРІЗНЯТИ</span>
+                <h2>На що можна <span>витрачати гроші?</span></h2>
+
+                <p>
+                    Витрати можна поділити на дві основні групи.
+                </p>
+            </div>
+
+            <div class="expense-type-grid">
+
+                <div class="expense-type necessary">
+                    <span class="type-tag">НЕОБХІДНО</span>
+                    <h3>Обов'язкові витрати</h3>
+
+                    <p>
+                        Це витрати, без яких важко обійтися.
+                        До них належать:
+                    </p>
+
+                    <ul>
+                        <li>Продукти харчування.</li>
+                        <li>Транспорт.</li>
+                        <li>Оплата житла.</li>
+                        <li>Ліки.</li>
+                        <li>Необхідне шкільне приладдя.</li>
+                    </ul>
+                </div>
+
+                <div class="expense-type optional">
+                    <span class="type-tag">МОЖНА ВІДКЛАСТИ</span>
+                    <h3>Необов'язкові витрати</h3>
+
+                    <p>
+                        Це покупки, які можна відкласти
+                        або взагалі не здійснювати. Наприклад:
+                    </p>
+
+                    <ul>
+                        <li>Солодощі.</li>
+                        <li>Іграшки.</li>
+                        <li>Комп'ютерні ігри.</li>
+                        <li>Нові аксесуари.</li>
+                        <li>Походи в кафе.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="budget-note">
+                <strong>Приклад:</strong>
+                <p>
+                    Якщо школяр має 500 гривень на тиждень,
+                    йому спочатку потрібно виділити гроші на проїзд і обід,
+                    а вже потім вирішувати, скільки можна витратити
+                    на розваги.
+                </p>
+            </div>
+
+        </section>
+
+
+        <section class="budget-steps">
+
+            <div class="budget-heading">
+                <span class="budget-label">04 · ПЛАНУВАННЯ</span>
+                <h2>Як правильно скласти <span>бюджет?</span></h2>
+
+                <p>
+                    Скласти бюджет нескладно. Для цього достатньо
+                    виконати кілька кроків:
+                </p>
+            </div>
+
+            <div class="steps-list">
+
+                <div class="budget-step">
+                    <span>01</span>
+                    <p>Записати всі гроші, які планується отримати
+                       за тиждень або місяць.</p>
+                </div>
+
+                <div class="budget-step">
+                    <span>02</span>
+                    <p>Скласти список необхідних витрат.</p>
+                </div>
+
+                <div class="budget-step">
+                    <span>03</span>
+                    <p>Окремо записати необов'язкові покупки.</p>
+                </div>
+
+                <div class="budget-step">
+                    <span>04</span>
+                    <p>Визначити суму, яку можна відкласти.</p>
+                </div>
+
+                <div class="budget-step">
+                    <span>05</span>
+                    <p>Стежити за витратами та порівнювати їх
+                       із початковим планом.</p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <section class="budget-example">
+
+            <div class="budget-heading">
+                <span class="budget-label">05 · ПРИКЛАД ІЗ ЖИТТЯ</span>
+                <h2>Розподіляємо <span>700 гривень.</span></h2>
+
+                <p>
+                    Припустімо, школяр отримав 700 гривень.
+                    Подивімося, як можна розподілити цю суму.
+                </p>
+            </div>
+
+            <div class="example-container">
+
+                <div class="example-total">
+                    <span>ЗАГАЛЬНА СУМА</span>
+                    <strong>700 <small>грн</small></strong>
+                    <p>Бюджет на один тиждень</p>
+                </div>
+
+                <div class="example-list">
+
+                    <div class="example-item">
+                        <div class="example-info">
+                            <span>Проїзд</span>
+                            <strong>200 грн</strong>
+                        </div>
+                        <div class="example-bar">
+                            <div class="bar-fill bar-one"></div>
+                        </div>
+                    </div>
+
+                    <div class="example-item">
+                        <div class="example-info">
+                            <span>Обіди</span>
+                            <strong>150 грн</strong>
+                        </div>
+                        <div class="example-bar">
+                            <div class="bar-fill bar-two"></div>
+                        </div>
+                    </div>
+
+                    <div class="example-item">
+                        <div class="example-info">
+                            <span>Розваги</span>
+                            <strong>100 грн</strong>
+                        </div>
+                        <div class="example-bar">
+                            <div class="bar-fill bar-three"></div>
+                        </div>
+                    </div>
+
+                    <div class="example-item">
+                        <div class="example-info">
+                            <span>Заощадження</span>
+                            <strong>150 грн</strong>
+                        </div>
+                        <div class="example-bar">
+                            <div class="bar-fill bar-four"></div>
+                        </div>
+                    </div>
+
+                    <div class="example-item">
+                        <div class="example-info">
+                            <span>Резерв на непередбачені витрати</span>
+                            <strong>100 грн</strong>
+                        </div>
+                        <div class="example-bar">
+                            <div class="bar-fill bar-five"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <p class="example-conclusion">
+                Таким чином, гроші розподілені заздалегідь,
+                і ймовірність витратити всю суму за кілька
+                днів стає набагато меншою.
+            </p>
+
+        </section>
+
+
+        <section class="budget-facts">
+
+            <div class="budget-heading">
+                <span class="budget-label">06 · ДІЗНАЙСЯ БІЛЬШЕ</span>
+                <h2>Цікаві <span>факти.</span></h2>
+            </div>
+
+            <div class="facts-grid">
+
+                <div class="fact-card">
+                    <span>01</span>
+                    <p>
+                        Раніше люди записували свої доходи та витрати
+                        у спеціальні паперові книги, які називалися
+                        домашніми бухгалтерськими книгами.
+                    </p>
+                </div>
+
+                <div class="fact-card">
+                    <span>02</span>
+                    <p>
+                        Навіть невеликі щоденні витрати можуть за місяць
+                        перетворитися на значну суму. Наприклад,
+                        купівля напою за 30 грн щодня коштуватиме
+                        приблизно 900 грн на місяць.
+                    </p>
+                </div>
+
+                <div class="fact-card">
+                    <span>03</span>
+                    <p>
+                        Складання бюджету допомагає не лише заощаджувати,
+                        а й спокійніше ставитися до грошей, адже
+                        людина розуміє, на що вона може розраховувати.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <div class="peeking-cat-wrap" aria-hidden="true">
+            <svg class="peeking-cat" viewBox="0 0 180 115" xmlns="http://www.w3.org/2000/svg">
+                <path class="cat-fur" d="M35 58 L24 14 L68 38 Z"/>
+                <path class="cat-fur" d="M145 58 L156 14 L112 38 Z"/>
+                <path class="cat-ear-inner" d="M39 50 L32 24 L59 39 Z"/>
+                <path class="cat-ear-inner" d="M141 50 L148 24 L121 39 Z"/>
+                <path class="cat-fur" d="M22 115 C22 52, 50 32, 90 32 C130 32, 158 52, 158 115 Z"/>
+                <ellipse class="cat-muzzle" cx="90" cy="84" rx="44" ry="27"/>
+                <g class="cat-eye">
+                    <circle cx="64" cy="76" r="14" fill="#FFFFFF"/>
+                    <circle class="cat-pupil" cx="64" cy="76" r="6.5" fill="#253B56"/>
+                    <circle class="cat-glint" cx="61.5" cy="73.5" r="2" fill="#FFFFFF"/>
+                </g>
+                <g class="cat-eye">
+                    <circle cx="116" cy="76" r="14" fill="#FFFFFF"/>
+                    <circle class="cat-pupil" cx="116" cy="76" r="6.5" fill="#253B56"/>
+                    <circle class="cat-glint" cx="113.5" cy="73.5" r="2" fill="#FFFFFF"/>
+                </g>
+                <polygon class="cat-ear-inner" points="85,89 95,89 90,94"/>
+                <path class="cat-mouth" d="M83 97 Q90 102 97 97" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <rect class="cat-fur" x="42" y="103" width="26" height="12" rx="6"/>
+                <rect class="cat-fur" x="112" y="103" width="26" height="12" rx="6"/>
+            </svg>
+        </div>
+
+        <section class="budget-conclusion">
+
+            <div class="conclusion-content">
+                <span class="budget-label">07 · ГОЛОВНЕ</span>
+
+                <h2>Плануй сьогодні — досягай <span>завтра.</span></h2>
+
+                <p>
+                    Особистий бюджет допомагає грамотно розпоряджатися
+                    грошима та уникати непотрібних витрат.
+                    Необов'язково мати великий дохід, щоб навчитися
+                    планувати фінанси. Головне — розуміти, скільки
+                    грошей надходить, на що вони витрачаються та яку суму
+                    можна зберегти. Чим раніше людина навчиться
+                    складати бюджет, тим легше їй буде керувати
+                    своїми фінансами в майбутньому.
+                </p>
+
+                <a href="pocket-money.html" class="budget-button">
+                    Наступний розділ: Кишенькові гроші →
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <a href="../index.html" class="logo">Fin<span>Smart.</span></a>
+
+        <p>Навчайся. Плануй. Досягай.</p>
+
+        <p>© 2026 FinSmart Project</p>
+    </footer>
+
+    <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Повернутися наверх" title="Наверх">
+        ↑
+    </button>
+
+    <script src="../script.js"></script>
+
+</body>
+</html>

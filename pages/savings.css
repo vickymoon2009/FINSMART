@@ -1,0 +1,435 @@
+.savings-page {
+    overflow-x: hidden;
+}
+
+.savings-hero {
+    min-height: 430px;
+    padding: 65px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: var(--pale-blue);
+    transition: background-color 0.25s ease;
+}
+
+.savings-hero-text {
+    max-width: 600px;
+}
+
+.savings-label {
+    color: var(--light-blue);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.savings-hero h1 {
+    color: var(--text-main);
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.savings-hero h1 span {
+    color: var(--light-blue);
+}
+
+.savings-hero p {
+    color: var(--text-main);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.savings-hero-image img {
+    width: 310px;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+.savings-intro {
+    padding: 80px 10%;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.savings-intro h2,
+.savings-section-heading h2 {
+    color: var(--text-main);
+    font-size: 32px;
+    margin: 15px 0;
+}
+
+.savings-intro p,
+.savings-section-heading p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.savings-intro-note {
+    background: var(--gray);
+    border-radius: 25px;
+    padding: 30px;
+    transition: background-color 0.25s ease;
+}
+
+.savings-intro-note span {
+    font-size: 35px;
+}
+
+.savings-intro-note h3 {
+    color: var(--text-main);
+    margin: 15px 0 10px;
+}
+
+.savings-section-heading {
+    max-width: 750px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.savings-goal {
+    padding: 75px 10%;
+    background: var(--bg-main);
+    transition: background-color 0.25s ease;
+}
+
+.savings-goal-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.savings-goal-card {
+    background: var(--input-bg);
+    border-radius: 20px;
+    padding: 25px;
+    transition: background-color 0.25s ease;
+}
+
+.savings-goal-card span {
+    color: var(--light-blue);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.savings-goal-card h3 {
+    color: var(--text-main);
+    margin: 15px 0 10px;
+}
+
+.savings-goal-card p {
+    color: var(--text-muted);
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.savings-example {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: var(--pink);
+    border-radius: 20px;
+    padding: 25px;
+    margin-top: 35px;
+    transition: background-color 0.25s ease;
+}
+
+.savings-example > span {
+    font-size: 32px;
+}
+
+.savings-example h3 {
+    color: var(--text-main);
+    margin-bottom: 10px;
+}
+
+.savings-example p {
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.savings-methods {
+    padding: 75px 10%;
+}
+
+.savings-methods-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.savings-method-card {
+    background: var(--bg-alt);
+    border-radius: 20px;
+    padding: 30px;
+    transition: background-color 0.25s ease;
+}
+
+.savings-method-card span {
+    font-size: 35px;
+}
+
+.savings-method-card h3 {
+    color: var(--text-main);
+    margin: 15px 0 10px;
+}
+
+.savings-method-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.savings-calculation {
+    padding: 75px 10%;
+    background: var(--bg-alt);
+    transition: background-color 0.25s ease;
+}
+
+.savings-formula {
+    max-width: 800px;
+    margin: 0 auto 35px;
+    padding: 30px;
+    background: #253B56;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.savings-formula span {
+    color: #D9E2E4;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.savings-formula p {
+    color: #FFFFFF;
+    font-size: 19px;
+    line-height: 1.7;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.savings-calculation-example {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 35px;
+    background: var(--input-bg);
+    border-radius: 20px;
+    transition: background-color 0.25s ease;
+}
+
+.savings-calculation-example h3 {
+    color: var(--text-main);
+    font-size: 21px;
+    margin-bottom: 25px;
+}
+
+.savings-numbers {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.savings-numbers div {
+    background: var(--pale-blue);
+    border-radius: 15px;
+    padding: 20px;
+    transition: background-color 0.25s ease;
+}
+
+.savings-numbers span {
+    display: block;
+    color: var(--text-muted);
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.savings-numbers strong {
+    color: var(--text-main);
+    font-size: 22px;
+}
+
+.savings-math {
+    margin: 25px 0;
+    padding: 20px;
+    background: var(--bg-main);
+    border-radius: 15px;
+    text-align: center;
+    color: var(--text-main);
+    font-size: 24px;
+    font-weight: bold;
+    transition: background-color 0.25s ease;
+}
+
+.savings-calculation-example > p {
+    color: var(--text-muted);
+    line-height: 1.7;
+}
+
+.savings-faster {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-top: 20px;
+    padding: 20px;
+    background: var(--pink);
+    border-radius: 15px;
+    transition: background-color 0.25s ease;
+}
+
+.savings-faster span {
+    font-size: 27px;
+}
+
+.savings-faster p {
+    color: var(--text-main);
+    line-height: 1.7;
+}
+
+.savings-reminder {
+    max-width: 800px;
+    margin: 30px auto 0;
+    color: var(--text-muted);
+    line-height: 1.8;
+    text-align: center;
+}
+
+.savings-facts {
+    padding: 75px 10%;
+    background: var(--bg-main);
+    transition: background-color 0.25s ease;
+}
+
+.savings-facts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    align-items: start;
+}
+
+.savings-fact-card {
+    background: var(--input-bg);
+    border-radius: 20px;
+    padding: 28px;
+    transition: background-color 0.25s ease;
+}
+
+.savings-fact-card span {
+    font-size: 32px;
+}
+
+.savings-fact-card p {
+    color: var(--text-muted);
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.savings-conclusion {
+    margin: 75px 10%;
+    padding: 55px 30px;
+    text-align: center;
+    background: var(--pale-blue);
+    border-radius: 25px;
+    transition: background-color 0.25s ease;
+}
+
+.savings-conclusion h2 {
+    color: var(--text-main);
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.savings-conclusion p {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+.savings-button {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.savings-button:hover {
+    background: var(--light-blue);
+}
+
+@media (max-width: 900px) {
+    .savings-goal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .savings-facts-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .savings-hero h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 650px) {
+    .savings-hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 7%;
+    }
+
+    .savings-hero-image img {
+        width: 220px;
+    }
+
+    .savings-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .savings-methods-grid,
+    .savings-numbers {
+        grid-template-columns: 1fr;
+    }
+
+    .savings-goal-grid,
+    .savings-facts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .savings-intro,
+    .savings-goal,
+    .savings-methods,
+    .savings-calculation,
+    .savings-facts {
+        padding: 55px 7%;
+    }
+
+    .savings-hero h1 {
+        font-size: 35px;
+    }
+
+    .savings-intro h2,
+    .savings-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .savings-conclusion {
+        margin: 50px 7%;
+        padding: 40px 20px;
+    }
+
+    .savings-formula p {
+        font-size: 16px;
+    }
+
+    .savings-math {
+        font-size: 20px;
+    }
+}

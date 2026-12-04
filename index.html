@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinSmart — Фінансова грамотність</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Fin<span>Smart.</span></a>
+
+        <nav class="navigation">
+            <a href="#about">Про проєкт</a>
+            <a href="#sections">Навчання</a>
+            <a href="#team">Наша команда</a>
+        </nav>
+
+        <div class="header-actions">
+            <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Перемкнути тему" title="Змінити тему">
+                🌙
+            </button>
+            <a href="#sections" class="header-button">
+                Почати навчання →
+            </a>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+
+                <h1>
+                    Навчайся керувати
+                    <span>грошима</span>
+                    з розумом.
+                </h1>
+
+                <p class="description">
+                    Фінансова грамотність — це не нудно!
+                    Вивчай гроші, плануй бюджет і навчайся
+                    правильно розпоряджатися своїми фінансами.
+                </p>
+
+            </div>
+
+            <div class="hero-image">
+                <div class="cat-circle">
+                    <img src="image/dumbcat-removebg-preview.png"
+                         alt="Фінтик">
+                </div>
+            </div>
+        </section>
+
+        <section class="about" id="about">
+
+            <div class="about-content">
+                <h2>
+                    Знання сьогодні —
+                    <span>впевненість завтра.</span>
+                </h2>
+
+                <p>
+                    FinSmart — освітній проєкт,
+                    який допомагає школярам розібратися
+                    у світі фінансів. Тут ти дізнаєшся,
+                    як планувати витрати, заощаджувати
+                    гроші та уникати фінансових помилок.
+                </p>
+            </div>
+
+            <div class="about-image">
+                <img src="image/catstaying-removebg-preview.png" alt="Фінтик про проєкт">
+            </div>
+
+        </section>
+
+        <section class="sections" id="sections">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Обирай свій <span>розділ.</span></h2>
+                </div>
+            </div>
+
+            <div class="cards-wrapper">
+
+                <img src="image/catwalking-removebg-preview.png"
+                     class="walking-cat"
+                     alt="Фінтик іде">
+
+                <div class="cards">
+
+                    <article class="card card-blue" data-section="budget">
+                        <img src="image/cathuggingmoney-removebg-preview.png"
+                             alt="Особистий бюджет">
+
+                        <h3>Мій бюджет</h3>
+                        <p>
+                            Навчайся планувати доходи та витрати,
+                            щоб контролювати свої гроші.
+                        </p>
+                        <a href="pages/budget.html">Вивчити розділ →</a>
+                    </article>
+
+                    <article class="card card-gray" data-section="pocket">
+                        <img src="image/sillycat-removebg-preview.png"
+                             alt="Кишенькові гроші">
+
+                        <h3>Кишенькові гроші</h3>
+                        <p>
+                            Дізнайся, як розумно використовувати
+                            кишенькові гроші та на що їх витрачати.
+                        </p>
+                        <a href="pages/pocket-money.html">Вивчити розділ →</a>
+                    </article>
+
+                    <article class="card card-blue" data-section="savings">
+                        <img src="image/kittyyy-removebg-preview.png"
+                             alt="Заощадження">
+
+                        <h3>Заощадження</h3>
+                        <p>
+                            Дізнайся, як ставити фінансові цілі
+                            та поступово накопичувати на мрію.
+                        </p>
+                        <a href="pages/savings.html">Вивчити розділ →</a>
+                    </article>
+
+                    <article class="card card-pink" data-section="mistakes">
+                        <img src="image/kittycrying-removebg-preview.png"
+                             alt="Фінансові помилки">
+
+                        <h3>Фінансові помилки</h3>
+                        <p>
+                            Навчися розпізнавати неправильні
+                            фінансові рішення та уникати їх.
+                        </p>
+                        <a href="pages/mistakes.html">Вивчити розділ →</a>
+                    </article>
+
+                </div>
+            </div>
+
+            <form class="budget-form" id="budget-form">
+                <input type="number" id="sum-input" placeholder="Сума">
+                <select id="section-select">
+                    <option value="budget">Мій бюджет</option>
+                    <option value="pocket">Кишенькові гроші</option>
+                    <option value="savings">Заощадження</option>
+                    <option value="mistakes">Фінансові помилки</option>
+                </select>
+                <button type="submit" class="header-button">Перевірити</button>
+                <span id="form-output"></span>
+            </form>
+
+        </section>
+
+        <div class="peeking-cat-wrap" aria-hidden="true">
+            <svg class="peeking-cat" viewBox="0 0 180 115" xmlns="http://www.w3.org/2000/svg">
+                <path class="cat-fur" d="M35 58 L24 14 L68 38 Z"/>
+                <path class="cat-fur" d="M145 58 L156 14 L112 38 Z"/>
+                <path class="cat-ear-inner" d="M39 50 L32 24 L59 39 Z"/>
+                <path class="cat-ear-inner" d="M141 50 L148 24 L121 39 Z"/>
+
+                <path class="cat-fur" d="M22 115 C22 52, 50 32, 90 32 C130 32, 158 52, 158 115 Z"/>
+
+                <ellipse class="cat-muzzle" cx="90" cy="84" rx="44" ry="27"/>
+
+                <g class="cat-eye">
+                    <circle cx="64" cy="76" r="14" fill="#FFFFFF"/>
+                    <circle class="cat-pupil" cx="64" cy="76" r="6.5" fill="#253B56"/>
+                    <circle class="cat-glint" cx="61.5" cy="73.5" r="2" fill="#FFFFFF"/>
+                </g>
+
+                <g class="cat-eye">
+                    <circle cx="116" cy="76" r="14" fill="#FFFFFF"/>
+                    <circle class="cat-pupil" cx="116" cy="76" r="6.5" fill="#253B56"/>
+                    <circle class="cat-glint" cx="113.5" cy="73.5" r="2" fill="#FFFFFF"/>
+                </g>
+
+                <polygon class="cat-ear-inner" points="85,89 95,89 90,94"/>
+                <path class="cat-mouth" d="M83 97 Q90 102 97 97" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+                <rect class="cat-fur" x="42" y="103" width="26" height="12" rx="6"/>
+                <rect class="cat-fur" x="112" y="103" width="26" height="12" rx="6"/>
+            </svg>
+        </div>
+
+        <section class="rules">
+
+            <h2>П'ять правил фінансової <span>грамотності.</span></h2>
+
+            <div class="rules-list">
+                <div class="rule">
+                    <span>01</span>
+                    <p>Плануй свої витрати.</p>
+                </div>
+
+                <div class="rule">
+                    <span>02</span>
+                    <p>Не витрачай більше, ніж маєш.</p>
+                </div>
+
+                <div class="rule">
+                    <span>03</span>
+                    <p>Відкладай гроші.</p>
+                </div>
+
+                <div class="rule">
+                    <span>04</span>
+                    <p>Порівнюй ціни.</p>
+                </div>
+
+                <div class="rule">
+                    <span>05</span>
+                    <p>Захищай свої гроші.</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer" id="team">
+        <div class="footer-team">
+            <h3>Наша команда</h3>
+
+            <div class="footer-members">
+                <div class="member">
+                    <img src="image/member1.jpg" alt="Микола Свиридонов">
+                    <div class="member-info">
+                        <strong>Свиридонов Микола</strong>
+                        <span>Розробник</span>
+                    </div>
+                </div>
+
+                <div class="member">
+                    <img src="image/member2.jpg" alt="Микола Тарнавський">
+                    <div class="member-info">
+                        <strong>Тарнавський Микола</strong>
+                        <span>Розробник</span>
+                    </div>
+                </div>
+
+                <div class="member">
+                    <img src="image/member3.jpg" alt="Вікторія Потапова">
+                    <div class="member-info">
+                        <strong>Потапова Вікторія</strong>
+                        <span>Дизайнер</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+
+    <footer class="footer">
+        
+        <a href="#" class="logo">Fin<span>Smart.</span></a>
+
+        <p>Навчайся. Плануй. Досягай.</p>
+
+        <p>© 2026 FinSmart Project</p>
+
+    </footer>
+
+    <button type="button" class="scroll-top-btn" id="scroll-top-btn" aria-label="Повернутися наверх" title="Наверх">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
